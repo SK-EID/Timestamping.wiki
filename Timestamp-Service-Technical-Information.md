@@ -4,7 +4,7 @@ Time-stamping Service is a HTTP service that responds to HTTP POST method.
 # Technical Data
 | Parameter  | Value  |
 |--------------|-----------|
-| Service address | [http://tsa.sk.ee/](http://tsa.sk.ee/) |
+| Service address | [http://tsa.sk.ee/](http://tsa.sk.ee/) <br> [https://tsa.sk.ee/](https://tsa.sk.ee/)|
 | Service certificate             | [SK TIMESTAMPING AUTHORITY 2023](http://www.skidsolutions.eu/Repositoorium/SK-sertifikaadid/ajatempliteenuse-sertifikaadid)          |
 | Repository              | SK ID Solutions AS Time-Stamping Authority Practice Statement v6.0 [PDF](https://www.skidsolutions.eu/upload/files/SK_TSA_PS_v6_0_20211215.pdf) <br><br> Previous versions are available at [https://www.skidsolutions.eu/repositoorium/ajatembelduse-pohimotted/](https://www.skidsolutions.eu/repositoorium/ajatembelduse-pohimotted/)          |
 | Time-Stamping policy OID             | 0.4.0.2023.1.1           |
