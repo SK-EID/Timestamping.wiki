@@ -1,5 +1,5 @@
 # Abstract
-Time-stamping Service is a HTTP service that responds to HTTP POST method.
+Timestamping Service is a HTTP service that responds to HTTP POST method.
 
 # Technical Data
 | Parameter  | Value  |
