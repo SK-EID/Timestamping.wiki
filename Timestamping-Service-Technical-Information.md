@@ -18,3 +18,4 @@ Timestamping Service is a HTTP service that responds to HTTP POST method
 | Response to the request from a client that has no access to the timestamping service| HTTP status code 403 - Forbidden|
 |Response to the non-timestamping query | HTTP status code 400 - Bad request|
  
+
