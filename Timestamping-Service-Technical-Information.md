@@ -1,7 +1,6 @@
-# Abstract
-Timestamping Service is a HTTP service that responds to HTTP POST method.
 
 # Technical Data
+Timestamping Service is a HTTP service that responds to HTTP POST method
 | Parameter  | Value  |
 |--------------|-----------|
 | LIVE Service address | <b>Issuer CN=EE Certification Centre Root CA<br></b> [http://tsa.sk.ee/](http://tsa.sk.ee/) <br> [https://tsa.sk.ee/](https://tsa.sk.ee/)|
