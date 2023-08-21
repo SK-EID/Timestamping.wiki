@@ -3,7 +3,7 @@
 Timestamping Service is a HTTP service that responds to HTTP POST method
 | Parameter  | Value  |
 |--------------|-----------|
-| LIVE Service address | <b>Issuer CN=EE Certification Centre Root CA<br></b> [http://tsa.sk.ee/](http://tsa.sk.ee/) <br> [https://tsa.sk.ee/](https://tsa.sk.ee/) <br> TLS certificate to be included in the client application trust list is available at [https://c.sk.ee/tsa-tls/tsa_sk_ee.crt](https://c.sk.ee/tsa-tls/tsa_sk_ee.crt) |
+| LIVE Service address | <b>Issuer CN=EE Certification Centre Root CA<br></b> [http://tsa.sk.ee/](http://tsa.sk.ee/) <br> [https://tsa.sk.ee/](https://tsa.sk.ee/) <br> TLS certificate for HTTPS endpoint to be included in the client application trust list is available at [https://c.sk.ee/tsa-tls/tsa_sk_ee.crt](https://c.sk.ee/tsa-tls/tsa_sk_ee.crt) |
 | LIVE Service certificate             | [SK TIMESTAMPING AUTHORITY 2023](https://www.skidsolutions.eu/en/Repository/certs/time-stamping-certificates)          |
 | Repository              | SK ID Solutions AS Timestamping Authority Practice Statement v6.0 [PDF](https://www.skidsolutions.eu/upload/files/SK_TSA_PS_v6_0_20211215.pdf)           |
 | Timestamping policy OID             | 0.4.0.2023.1.1           |
