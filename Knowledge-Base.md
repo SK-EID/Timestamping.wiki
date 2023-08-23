@@ -39,7 +39,7 @@ _Figure 4: New setup for production environment for period November 2023 - Janua
 
 _Figure 5: Production environment setup starting January 2024_
 
-### 2. How the change could be tested?
+**2. How the change could be tested?**
 In TEST timestamping service, there are two brand new endpoints available in addition to existing one, by following:
 
 **EXISTING:**
@@ -51,13 +51,13 @@ In TEST timestamping service, there are two brand new endpoints available in add
 Please check Figure 2 to see picture of test environment setup. The same setup will be also in production see Figure 3!
 All new test PKI chain certificates can be found from SK repository [here](https://www.skidsolutions.eu/en/Repository/certs/certificates-for-testing)
 
-### 3. When will the change come into effect?
+**3. When will the change come into effect?**
 
 We have already initiated changes in timestamping TEST environment so that you can already start testing.
 
 We will provide exact and detailed timeline during September 2023 about changes planned for production environment. 
 
-### 4. Who will be affected by this change?
+**4. Who will be affected by this change?**
 
 All e-services, applications and information systems using directly or indirectly SK timestamping service, but not limited to:
 
@@ -65,26 +65,26 @@ All e-services, applications and information systems using directly or indirectl
 * signing solution providers
 * solutions which use custom trust store for certificates instead of EU Trusted List
 
-### 5. What are the key aspects to pinpoint, to keep everything working and be ready on time?
+**5. What are the key aspects to pinpoint, to keep everything working and be ready on time?**
 1. make sure that new PKI hierarchy certificates in your information system are supported/trusted
 2. test new endpoints as soon as possible to adopt with new signing algorithms.
 3. make changes, if necessary.
 
-### 6. What will happen if you do nothing? 
+**6. What will happen if you do nothing? **
 It is important to note that production endpoint tsa.sk.ee will stay available but will start using new PKI hierarchy and certificate with ECC 256-bit integer from January 2024. Your solutions might stop working if they are not compatible with new setup. 
 
 We recommend you to test your services in our public test environment and verify that your services are ready to support the changes ahead!
 
 
-### 7. Why are all these changes necessary?
+**7. Why are all these changes necessary?**
 
 Transition to new PKI hierarchy is needed to replace the current EE Certification Centre Root CA chain what will be expired by end of 2030. Moving to new PKI hierarchy and using more secure key lenghts add more security and helps to preserve the integrity of timestamps.
 
 
-### 8. What will happen with current Timestamping PKI hierarchy ((EE Certification Centre Root CA), will it fade away?
+**8. What will happen with current Timestamping PKI hierarchy (EE Certification Centre Root CA), will it fade away?**
 YES! It will happen in January 2024, when timestamping certificate under new PKI TSA will be used by default under tsa.sk.ee endpoint. We will provide you with more detailed information during September 2023 about exact change timeline for production environment.
 
-### 9. What about new timestamping service being in Trusted list?
+**9. What about new timestamping service being in Trusted list?**
 Test certificates are already added into test Trusted List [https://open-eid.github.io/test-TL/](https://open-eid.github.io/test-TL/) managed by RIA (Estonian Information System Authority).
 
 New production timestamping certificates (ECC and RSA) will be also added in the EU [Trusted List](https://sr.riik.ee/en.html) as soon as conformity assessment is done by eIDAS auditors and later approved by conformity assessment body RIA. Exact date will be provided in autumn.
