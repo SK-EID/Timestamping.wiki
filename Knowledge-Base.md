@@ -1,4 +1,3 @@
-# Useful information and QA for Time-Stamping service
 
 ## Changes in Time-Stamping service 2023/2024
 
