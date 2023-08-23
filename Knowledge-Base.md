@@ -8,7 +8,9 @@ Current timestamping service available for production (tsa.sk.ee) and test (tsa.
 **TEST**: TEST of EE Certification Centre Root CA → DEMO SK TIMESTAMPING AUTHORITY 2020
 
 **PRODUCTION**: EE Certification Centre Root CA → SK TIMESTAMPING AUTHORITY 2023. See Figure 1 for current production setup.
+
 ![Figure 1: Current production setup of timestamping service](https://raw.githubusercontent.com/SK-EID/Timestamping/main/docs/images/fig1_TSA%20AS_IS.png)
+
 _Figure 1: Current production setup of timestamping service_
 
 **Firstly**, new timestamping service certificates will be issued under new PKI hierarchy. Before certificate was issued directly under root, now there will be intermediate certificate under which timestamping certificate is being issued.
