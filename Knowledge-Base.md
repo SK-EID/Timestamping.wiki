@@ -2,7 +2,8 @@
 
 ## Changes in Time-Stamping service 2023/2024
 
-### 1. What are the main differences between current and future setup?
+**1. What are the main differences between current and future setup?**
+
 Current timestamping service available for production (tsa.sk.ee) and test (tsa.demo.sk.ee) uses RSA 2048 key size and timestamping certificate issued as follows:
 
 **TEST**: TEST of EE Certification Centre Root CA → DEMO SK TIMESTAMPING AUTHORITY 2020
