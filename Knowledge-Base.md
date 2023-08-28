@@ -69,7 +69,8 @@ All e-services, applications and information systems using directly or indirectl
 2. test new endpoints as soon as possible to adopt with new signing algorithms.
 3. make changes, if necessary.
 
-**6. What will happen if you do nothing? **
+**6. What will happen if you do nothing?**
+
 It is important to note that production endpoint tsa.sk.ee will stay available but will start using new PKI hierarchy and certificate with ECC 256-bit integer from January 2024. Your solutions might stop working if they are not compatible with new setup. 
 
 We recommend you to test your services in our public test environment and verify that your services are ready to support the changes ahead!
