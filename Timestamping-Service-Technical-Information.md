@@ -1,13 +1,18 @@
 
 # Technical Data
 Timestamping Service is a HTTP service that responds to HTTP POST method
+
+## Service Endpoints
 | Parameter  | Value  |
 |--------------|-----------|
 | LIVE Service address | <b>Issuer CN=EE Certification Centre Root CA<br></b> [http://tsa.sk.ee/](http://tsa.sk.ee/) <br> [https://tsa.sk.ee/](https://tsa.sk.ee/) <br> TLS certificate for HTTPS endpoint to be included in the client application trust list is available at [https://c.sk.ee/tsa-tls/tsa_sk_ee.crt](https://c.sk.ee/tsa-tls/tsa_sk_ee.crt) |
 | LIVE Service certificate             | [SK TIMESTAMPING AUTHORITY 2023](https://www.skidsolutions.eu/en/Repository/certs/time-stamping-certificates)          |
+| TEST environment endpoints             | <b>Issuer CN=TEST of EE Certification Centre Root CA<br> </b>[http://tsa.demo.sk.ee/tsa/](http://tsa.demo.sk.ee/tsa/) <br>[https://tsa.demo.sk.ee/tsa/](https://tsa.demo.sk.ee/tsa/)   <br><br><b>Issuer CN=TEST of SK TSA CA 2023E</b><br>[https://tsa.demo.sk.ee/tsaecc](https://tsa.demo.sk.ee/tsaecc) (ECC-256 TSU Public Key certificate) <br><b>Issuer CN=TEST of SK TSA CA 2023R</b><br>[https://tsa.demo.sk.ee/tsarsa](https://tsa.demo.sk.ee/tsarsa) (RSA-4096 TSU Public Key certificate)   |
+
+| Parameter  | Value  |
+|--------------|-----------|
 | Repository              | SK ID Solutions AS Timestamping Authority Practice Statement v6.0 [PDF](https://www.skidsolutions.eu/upload/files/SK_TSA_PS_v6_0_20211215.pdf)           |
 | Timestamping policy OID             | 0.4.0.2023.1.1           |
-| TEST environment endpoints             | <b>Issuer CN=TEST of EE Certification Centre Root CA<br> </b>[http://tsa.demo.sk.ee/tsa/](http://tsa.demo.sk.ee/tsa/) <br>[https://tsa.demo.sk.ee/tsa/](https://tsa.demo.sk.ee/tsa/)   <br><br><b>Issuer CN=TEST of SK TSA CA 2023E</b><br>[https://tsa.demo.sk.ee/tsaecc](https://tsa.demo.sk.ee/tsaecc) (ECC-256 TSU Public Key certificate) <br><b>Issuer CN=TEST of SK TSA CA 2023R</b><br>[https://tsa.demo.sk.ee/tsarsa](https://tsa.demo.sk.ee/tsarsa) (RSA-4096 TSU Public Key certificate)   |
 |Supported hash algorithms | SHA256, SHA384, SHA512          |
 | Signing key parameter              |2048bit RSA,  4096bit RSA, elliptic curve P-256         |
 | Signing algorithm available             | SHA512withRSA, SHA256withECDSA        |
