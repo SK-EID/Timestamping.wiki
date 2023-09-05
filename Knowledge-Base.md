@@ -43,6 +43,7 @@ In TEST timestamping service, there are two brand new endpoints available in add
 
 **EXISTING:**
 * [http://tsa.demo.sk.ee/tsa](http://tsa.demo.sk.ee/tsa) - uses 2048 bit RSA key, certificate issued under test root certificate named CN=TEST of EE Certification Centre Root CA. Will start using new PKI hierarchy (certificate with ECC 256-bit integer) from 07.11.2023
+
 **NEW:**
 * [http://tsa.demo.sk.ee/tsaecc](http://tsa.demo.sk.ee/tsaecc) - uses ECC 256 bit integer key, certificate is issued under intermediate CA named CN=TEST of SK TSA CA 2023E
 * [http://tsa.demo.sk.ee/tsarsa](http://tsa.demo.sk.ee/tsarsa) - uses 4096 bit RSA key, certificate is issued under intermediate CA named CN=TEST of SK TSA CA 2023R
