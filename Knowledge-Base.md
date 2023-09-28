@@ -1,5 +1,13 @@
+# Changes in Time-Stamping service 2023/2024
 
-## Changes in Time-Stamping service 2023/2024
+## UPDATED: Important dates for timestamping service changes 2023/24 
+
+* **July 2023** - new TSA servive endpoints available in TEST/DEMO environment
+* **07.11.2023** - TEST/DEMO endpoint switch to new PKI chain (See Figure 3)
+* **08.11.2023** - new TSA service production endpoints available (See Figure 4)
+* **30.01.2024** - PRODUCTION endpoint tsa.sk.ee switch to new PKI chain (See Figure 5)
+
+***
 
 **1. What are the main differences between current and future setup?**
 
@@ -23,20 +31,20 @@ New PKI hierarchy together with new service endpoints are illustrated on Figure 
 
 ![Figure 2:  Current setup for test environment (valid until 07.11.2023)](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_2_current_setup_in_test.png?raw=true)
 
-_Figure 2:  Current setup for test environment (valid until 07.11.2023)_
+_Figure 2:  Current setup for test environment (valid until **07.11.2023**)_
 
 
 ![Figure 3:  Setup for test environment (valid from 07.11.2023)](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_3_TSA_DEMO_2.png?raw=true)
 
-_Figure 3:  Setup for test environment (valid from 07.11.2023)_
+_Figure 3:  Setup for test environment (valid from **07.11.2023**)_
 
-![Figure 4: New setup for production environment for period November 2023 - January 2024](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_4_TSA_TO%20BE.png?raw=true)
+![Figure 4: New setup for production environment for period 08.11.2023 - 29.01.2024](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_4_TSA_TO%20BE.png?raw=true)
 
-_Figure 4: New setup for production environment for period November 2023 - January 2024_
+_Figure 4: New setup for production environment for period **08.11.2023 - 29.01.2024**_
 
-![Figure 5: Production environment setup starting January 2024](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_5_TSA_TO%20BE_live.png?raw=true)
+![Figure 5: Production environment setup starting 30.01.2024](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_5_TSA_TO%20BE_live.png?raw=true)
 
-_Figure 5: Production environment setup starting January 2024_
+_Figure 5: Production environment setup starting **30.01.2024**_
 
 **2. How the change could be tested?**
 In TEST timestamping service, there are two brand new endpoints available in addition to existing one, by following:
@@ -54,8 +62,10 @@ All new test PKI chain certificates can be found from SK repository [here](https
 **3. When will the change come into effect?**
 
 We have already initiated changes in timestamping TEST environment so that you can already start testing.
+We will provide exact and detailed timeline during September 2023 about changes planned for production environment.
 
-We will provide exact and detailed timeline during September 2023 about changes planned for production environment. 
+**Update**: New timestamping service endpoints will be available in production starting 08.11.2023
+
 
 **4. Who will be affected by this change?**
 
@@ -84,6 +94,9 @@ Transition to new PKI hierarchy is needed to replace the current EE Certificatio
 
 **8. What will happen with current Timestamping PKI hierarchy (EE Certification Centre Root CA), will it fade away?**
 YES! It will happen in January 2024, when timestamping certificate under new PKI TSA will be used by default under tsa.sk.ee endpoint. We will provide you with more detailed information during September 2023 about exact change timeline for production environment.
+
+**Update**: tsa.sk.ee will be switched on new PKI chain 30.01.2024. See Figure 5 above.
+
 
 **9. What about new timestamping service being in Trusted list?**
 Test certificates are already added into test Trusted List [https://open-eid.github.io/test-TL/](https://open-eid.github.io/test-TL/) managed by RIA (Estonian Information System Authority).
