@@ -1,6 +1,6 @@
-# Changes in Time-Stamping service 2023/2024
+## Changes in Time-Stamping service 2023/2024
 
-## UPDATED: Important dates for timestamping service changes 2023/24 
+### UPDATED: Important dates for timestamping service changes 2023/24 
 
 * **July 2023** - new TSA servive endpoints available in TEST/DEMO environment
 * **07.11.2023** - TEST/DEMO endpoint switch to new PKI chain (See Figure 3)
