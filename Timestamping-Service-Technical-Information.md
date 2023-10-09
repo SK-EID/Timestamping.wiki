@@ -5,9 +5,9 @@ Timestamping Service is a HTTP service that responds to HTTP POST method
 ## Service Endpoints
 | Parameter  | Value  |
 |--------------|-----------|
-| LIVE Service address | <b>Issuer CN=EE Certification Centre Root CA<br></b> [http://tsa.sk.ee/](http://tsa.sk.ee/) <br> [https://tsa.sk.ee/](https://tsa.sk.ee/) <br> TLS certificate for HTTPS endpoint to be included in the client application trust list is available at [https://c.sk.ee/tsa-tls/tsa_sk_ee.crt](https://c.sk.ee/tsa-tls/tsa_sk_ee.crt) |
+| LIVE Service address | <b>Issuer CN=EE Certification Centre Root CA<br></b> [http://tsa.sk.ee](http://tsa.sk.ee) <br> [https://tsa.sk.ee](https://tsa.sk.ee) <br> TLS certificate for HTTPS endpoint to be included in the client application trust list is available at [https://c.sk.ee/tsa-tls/tsa_sk_ee.crt](https://c.sk.ee/tsa-tls/tsa_sk_ee.crt) |
 | LIVE Service certificate             | [SK TIMESTAMPING AUTHORITY 2023](https://www.skidsolutions.eu/en/Repository/certs/time-stamping-certificates)          |
-| TEST environment endpoints             | <b>Issuer CN=TEST of EE Certification Centre Root CA<br> </b>[http://tsa.demo.sk.ee/tsa/](http://tsa.demo.sk.ee/tsa/) <br>[https://tsa.demo.sk.ee/tsa/](https://tsa.demo.sk.ee/tsa/)   <br><br><b>Issuer CN=TEST of SK TSA CA 2023E</b><br>[https://tsa.demo.sk.ee/tsaecc](https://tsa.demo.sk.ee/tsaecc) (ECC-256 TSU Public Key certificate) <br><b>Issuer CN=TEST of SK TSA CA 2023R</b><br>[https://tsa.demo.sk.ee/tsarsa](https://tsa.demo.sk.ee/tsarsa) (RSA-4096 TSU Public Key certificate)   |
+| TEST environment endpoints             | <b>Issuer CN=TEST of EE Certification Centre Root CA<br> </b>[http://tsa.demo.sk.ee/tsa](http://tsa.demo.sk.ee/tsa) <br>[https://tsa.demo.sk.ee/tsa](https://tsa.demo.sk.ee/tsa)   <br><br><b>Issuer CN=TEST of SK TSA CA 2023E</b><br>[https://tsa.demo.sk.ee/tsaecc](https://tsa.demo.sk.ee/tsaecc) (ECC-256 TSU Public Key certificate) <br><b>Issuer CN=TEST of SK TSA CA 2023R</b><br>[https://tsa.demo.sk.ee/tsarsa](https://tsa.demo.sk.ee/tsarsa) (RSA-4096 TSU Public Key certificate)   |
 | TEST Service certificates             | See [Certificates for testing](https://www.skidsolutions.eu/en/repository/certs/certificates-for-testing)         |
 
 | Parameter  | Value  |
