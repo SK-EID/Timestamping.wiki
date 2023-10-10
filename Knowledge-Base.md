@@ -59,25 +59,27 @@ In TEST timestamping service, there are two brand new endpoints available in add
 Please check Figure 2 to see picture of test environment setup. The same setup will be also in production see Figure 3!
 All new test PKI chain certificates can be found from SK repository under tab named "Test certificates" [here](https://www.skidsolutions.eu/en/Repository/certs/certificates-for-testing)
 
-**3. What are the new service production endpoints and where could new certificates be downloaded?**
+**3. What are the new production service endpoints and where could new certificates be downloaded?**
 
 New TSA service endpoints for production:
 * http://tsa.sk.ee/ecc
 * http://tsa.sk.ee/rsa
+
 (all endpoints available also in HTTPS)
 
 New PKI chain certificates can be found in [SK repository](https://www.skidsolutions.eu/resources/certificates/)
+
 **ROOT certificates:**
-[SK ID Solutions ROOT G1R](http://c.sk.ee/SK_ID_Solutions_ROOT_G1R.der.crt)
-[SK ID Solutions ROOT G1E](http://c.sk.ee/SK_ID_Solutions_ROOT_G1E.der.crt)
+* [SK ID Solutions ROOT G1R](http://c.sk.ee/SK_ID_Solutions_ROOT_G1R.der.crt)
+* [SK ID Solutions ROOT G1E](http://c.sk.ee/SK_ID_Solutions_ROOT_G1E.der.crt)
 
 **Issuing CA certificates:**
-[SK TSA CA 2023R](http://c.sk.ee/SK_TSA_CA_2023R.der.crt)
-[SK TSA CA 2023E](http://c.sk.ee/SK_TSA_CA_2023E.der.crt)
+* [SK TSA CA 2023R](http://c.sk.ee/SK_TSA_CA_2023R.der.crt)
+* [SK TSA CA 2023E](http://c.sk.ee/SK_TSA_CA_2023E.der.crt)
 
 **Timestamping Unit certificates:**
-[SK TIMESTAMPING UNIT 2024R](http://c.sk.ee/SK_TIMESTAMPING_UNIT_2024R.der.crt)
-[SK TIMESTAMPING UNIT 2024E](http://c.sk.ee/SK_TIMESTAMPING_UNIT_2024E.der.crt)
+* [SK TIMESTAMPING UNIT 2024R](http://c.sk.ee/SK_TIMESTAMPING_UNIT_2024R.der.crt)
+* [SK TIMESTAMPING UNIT 2024E](http://c.sk.ee/SK_TIMESTAMPING_UNIT_2024E.der.crt)
 
 **4. When will the change come into effect?**
 
