@@ -59,7 +59,27 @@ In TEST timestamping service, there are two brand new endpoints available in add
 Please check Figure 2 to see picture of test environment setup. The same setup will be also in production see Figure 3!
 All new test PKI chain certificates can be found from SK repository under tab named "Test certificates" [here](https://www.skidsolutions.eu/en/Repository/certs/certificates-for-testing)
 
-**3. When will the change come into effect?**
+**3. What are the new service production endpoints and where could new certificates be downloaded?**
+
+New TSA service endpoints for production:
+* http://tsa.sk.ee/ecc
+* http://tsa.sk.ee/rsa
+(all endpoints available also in HTTPS)
+
+New PKI chain certificates can be found in [SK repository](https://www.skidsolutions.eu/resources/certificates/)
+**ROOT certificates:**
+[SK ID Solutions ROOT G1R](http://c.sk.ee/SK_ID_Solutions_ROOT_G1R.der.crt)
+[SK ID Solutions ROOT G1E](http://c.sk.ee/SK_ID_Solutions_ROOT_G1E.der.crt)
+
+**Issuing CA certificates:**
+[SK TSA CA 2023R](http://c.sk.ee/SK_TSA_CA_2023R.der.crt)
+[SK TSA CA 2023E](http://c.sk.ee/SK_TSA_CA_2023E.der.crt)
+
+**Timestamping Unit certificates:**
+[SK TIMESTAMPING UNIT 2024R](http://c.sk.ee/SK_TIMESTAMPING_UNIT_2024R.der.crt)
+[SK TIMESTAMPING UNIT 2024E](http://c.sk.ee/SK_TIMESTAMPING_UNIT_2024E.der.crt)
+
+**4. When will the change come into effect?**
 
 We have already initiated changes in timestamping TEST environment so that you can already start testing.
 We will provide exact and detailed timeline during September 2023 about changes planned for production environment.
@@ -67,7 +87,7 @@ We will provide exact and detailed timeline during September 2023 about changes 
 **Update**: New timestamping service endpoints will be available in production starting 08.11.2023
 
 
-**4. Who will be affected by this change?**
+**5. Who will be affected by this change?**
 
 All e-services, applications and information systems using directly or indirectly SK timestamping service, but not limited to:
 
@@ -75,30 +95,30 @@ All e-services, applications and information systems using directly or indirectl
 * signing solution providers
 * solutions which use custom trust store for certificates instead of EU Trusted List
 
-**5. What are the key aspects to pinpoint, to keep everything working and be ready on time?**
+**6. What are the key aspects to pinpoint, to keep everything working and be ready on time?**
 1. make sure that new PKI hierarchy certificates in your information system are supported/trusted
 2. test new endpoints as soon as possible to adopt with new signing algorithms.
 3. make changes, if necessary.
 
-**6. What will happen if you do nothing?**
+**7. What will happen if you do nothing?**
 
 It is important to note that production endpoint tsa.sk.ee will stay available but will start using new PKI hierarchy and certificate with ECC 256-bit integer from January 2024. Your solutions might stop working if they are not compatible with new setup. 
 
 We recommend you to test your services in our public test environment and verify that your services are ready to support the changes ahead!
 
 
-**7. Why are all these changes necessary?**
+**8. Why are all these changes necessary?**
 
 Transition to new PKI hierarchy is needed to replace the current EE Certification Centre Root CA chain what will be expired by end of 2030. Moving to new PKI hierarchy and using more secure key lenghts add more security and helps to preserve the integrity of timestamps.
 
 
-**8. What will happen with current Timestamping PKI hierarchy (EE Certification Centre Root CA), will it fade away?**
+**9. What will happen with current Timestamping PKI hierarchy (EE Certification Centre Root CA), will it fade away?**
 YES! It will happen in January 2024, when timestamping certificate under new PKI TSA will be used by default under tsa.sk.ee endpoint. We will provide you with more detailed information during September 2023 about exact change timeline for production environment.
 
 **Update**: tsa.sk.ee will be switched on new PKI chain 24.01.2024. See Figure 5 above.
 
 
-**9. What about new timestamping service being in Trusted list?**
+**10. What about new timestamping service being in Trusted list?**
 Test certificates are already added into test Trusted List [https://open-eid.github.io/test-TL/](https://open-eid.github.io/test-TL/) managed by RIA (Estonian Information System Authority).
 
 New production timestamping certificates (ECC and RSA) will be also added in the EU [Trusted List](https://sr.riik.ee/en.html) as soon as conformity assessment is done by eIDAS auditors and later approved by conformity assessment body RIA. 
