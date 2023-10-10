@@ -2,8 +2,8 @@
 
 ### UPDATED: Important dates for timestamping service changes 2023/24 
 
-* **July 2023** - new TSA servive endpoints available in TEST/DEMO environment
-* **07.11.2023** - TEST/DEMO endpoint switch to new PKI chain (See Figure 3)
+* **July 2023** - new TSA servive endpoints available in TEST environment
+* **07.11.2023** - TEST endpoint switch to new PKI chain (See Figure 3)
 * **08.11.2023** - new TSA service production endpoints available (See Figure 4)
 * **24.01.2024** - PRODUCTION endpoint tsa.sk.ee switch to new PKI chain (See Figure 5)
 
@@ -57,7 +57,7 @@ In TEST timestamping service, there are two brand new endpoints available in add
 * [http://tsa.demo.sk.ee/tsarsa](http://tsa.demo.sk.ee/tsarsa) - uses 4096 bit RSA key, certificate is issued under intermediate CA named CN=TEST of SK TSA CA 2023R
 
 Please check Figure 2 to see picture of test environment setup. The same setup will be also in production see Figure 3!
-All new test PKI chain certificates can be found from SK repository [here](https://www.skidsolutions.eu/en/Repository/certs/certificates-for-testing)
+All new test PKI chain certificates can be found from SK repository under tab named "Test certificates" [here](https://www.skidsolutions.eu/en/Repository/certs/certificates-for-testing)
 
 **3. When will the change come into effect?**
 
