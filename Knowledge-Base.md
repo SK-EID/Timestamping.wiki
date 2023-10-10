@@ -40,7 +40,7 @@ _Figure 3:  Setup for test environment (valid from **07.11.2023**)_
 
 ![Figure 4: New setup for production environment for period 08.11.2023 - 23.01.2024](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_4_TSA_TO%20BE.png?raw=true)
 
-_Figure 4: New setup for production environment for period **08.11.2023 - 29.01.2024**_
+_Figure 4: New setup for production environment for period **08.11.2023 - 23.01.2024**_
 
 ![Figure 5: Production environment setup starting 24.01.2024](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_5_TSA_TO%20BE_live.png?raw=true)
 
