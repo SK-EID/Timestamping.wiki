@@ -42,7 +42,7 @@ _Figure 3:  Setup for test environment (valid from **07.11.2023**)_
 
 _Figure 4: New setup for production environment for period **08.11.2023 - 29.01.2024**_
 
-![Figure 5: Production environment setup starting 30.01.2024](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_5_TSA_TO%20BE_live.png?raw=true)
+![Figure 5: Production environment setup starting 24.01.2024](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_5_TSA_TO%20BE_live.png?raw=true)
 
 _Figure 5: Production environment setup starting **30.01.2024**_
 
@@ -95,7 +95,7 @@ Transition to new PKI hierarchy is needed to replace the current EE Certificatio
 **8. What will happen with current Timestamping PKI hierarchy (EE Certification Centre Root CA), will it fade away?**
 YES! It will happen in January 2024, when timestamping certificate under new PKI TSA will be used by default under tsa.sk.ee endpoint. We will provide you with more detailed information during September 2023 about exact change timeline for production environment.
 
-**Update**: tsa.sk.ee will be switched on new PKI chain 30.01.2024. See Figure 5 above.
+**Update**: tsa.sk.ee will be switched on new PKI chain 24.01.2024. See Figure 5 above.
 
 
 **9. What about new timestamping service being in Trusted list?**
