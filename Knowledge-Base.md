@@ -44,7 +44,7 @@ _Figure 4: New setup for production environment for period **08.11.2023 - 23.01.
 
 ![Figure 5: Production environment setup starting 24.01.2024](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_5_TSA_TO%20BE_live.png?raw=true)
 
-_Figure 5: Production environment setup starting **30.01.2024**_
+_Figure 5: Production environment setup starting **24.01.2024**_
 
 **2. How the change could be tested?**
 In TEST timestamping service, there are two brand new endpoints available in addition to existing one, by following:
