@@ -12,7 +12,7 @@ Timestamping Service is a HTTP service that responds to HTTP POST method
 
 | Parameter  | Value  |
 |--------------|-----------|
-| Repository              | SK ID Solutions AS Timestamping Authority Practice Statement v6.0 [PDF](https://www.skidsolutions.eu/upload/files/SK_TSA_PS_v6_0_20211215.pdf)           |
+| Repository              | Timestamping Authority Practice Statement v7.0 [PDF](https://www.skidsolutions.eu/resources/time-stamping-principles-and-conditions-for-use/)           |
 | Timestamping policy OID             | 0.4.0.2023.1.1           |
 |Supported hash algorithms | SHA256, SHA384, SHA512          |
 | Signing key parameter              |2048bit RSA,  4096bit RSA, elliptic curve P-256         |
