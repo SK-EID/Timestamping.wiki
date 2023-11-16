@@ -2,10 +2,10 @@
 
 ### UPDATED: Important dates for timestamping service changes 2023/24 
 
-* **July 2023** - new TSA servive endpoints available in TEST environment
-* **07.11.2023** - TEST endpoint switch to new PKI chain (See Figure 3)
-* **08.11.2023** - new TSA service production endpoints available (See Figure 4)
-* **24.01.2024** - PRODUCTION endpoint tsa.sk.ee switch to new PKI chain (See Figure 5)
+* **July 2023** - new TSA servive endpoints available in TEST environment - **EXECUTED**
+* **07.11.2023** - TEST endpoint switch to new PKI chain (See Figure 3) - **EXECUTED**
+* **08.11.2023** - new TSA service production endpoints available (See Figure 4) - **EXECUTED**
+* **24.01.2024** - PRODUCTION endpoint tsa.sk.ee switch to new PKI chain (See Figure 5) - **IN PROGRESS**
 
 ***
 
@@ -123,5 +123,5 @@ YES! It will happen in January 2024, when timestamping certificate under new PKI
 **10. What about new timestamping service being in Trusted list?**
 Test certificates are already added into test Trusted List [https://open-eid.github.io/test-TL/](https://open-eid.github.io/test-TL/) managed by RIA (Estonian Information System Authority).
 
-New production timestamping certificates (ECC and RSA) will be also added in the EU [Trusted List](https://sr.riik.ee/en.html) as soon as conformity assessment is done by eIDAS auditors and later approved by conformity assessment body RIA. 
-Update: certificates will be publised in new version of Trusted List no later than 08.11.2023
+New production timestamping certificates (ECC and RSA) will be also added in the [Trusted List](https://sr.riik.ee/en.html) as soon as conformity assessment is done by eIDAS auditors and later approved by conformity assessment body RIA. 
+Update: certificates added in [EE Trusted List](https://sr.riik.ee/tsl/estonian-tsl.xml) ([EU Trusted List](https://eidas.ec.europa.eu/efda/tl-browser/#/screen/tl/EE/1))
