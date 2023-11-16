@@ -121,7 +121,8 @@ YES! It will happen in January 2024, when timestamping certificate under new PKI
 
 
 **10. What about new timestamping service being in Trusted list?**
-Test certificates are already added into test Trusted List [https://open-eid.github.io/test-TL/](https://open-eid.github.io/test-TL/) managed by RIA (Estonian Information System Authority).
 
-New production timestamping certificates (ECC and RSA) will be also added in the [Trusted List](https://sr.riik.ee/en.html) as soon as conformity assessment is done by eIDAS auditors and later approved by conformity assessment body RIA. 
-Update: certificates added in [EE Trusted List](https://sr.riik.ee/tsl/estonian-tsl.xml) ([EU Trusted List](https://eidas.ec.europa.eu/efda/tl-browser/#/screen/tl/EE/1))
+Production timestamping certificates (ECC and RSA) added in the [EE Trusted List](https://sr.riik.ee/en.html) ([EU Trusted List](https://eidas.ec.europa.eu/efda/tl-browser/#/screen/tl/EE/1))
+
+Test certificates are added into test Trusted List [https://open-eid.github.io/test-TL/](https://open-eid.github.io/test-TL/) managed by RIA (Estonian Information System Authority).
+
