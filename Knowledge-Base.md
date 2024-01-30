@@ -5,7 +5,7 @@
 * **July 2023** - new TSA servive endpoints available in TEST environment - **EXECUTED**
 * **07.11.2023** - TEST endpoint switch to new PKI chain (See Figure 3) - **EXECUTED**
 * **08.11.2023** - new TSA service production endpoints available (See Figure 4) - **EXECUTED**
-* **24.01.2024** @14:00 EET - PRODUCTION endpoint tsa.sk.ee switch to new PKI chain (See Figure 5) - **IN PROGRESS**
+* **24.01.2024** @14:00 EET - PRODUCTION endpoint tsa.sk.ee switch to new PKI chain (See Figure 5) - **EXECUTED**
 
 ***
 
