@@ -28,7 +28,33 @@ openssl ts -query -data file.txt -cert -sha256| tee request.tsq | curl -s -S -H 
 openssl ts -reply -in response.tsr -text
 ```
 
-## Quick Overview of Timestamping
+The output will look like this:
+
+```
+openssl ts -reply -in response.tsr -text
+Status info:
+Status: Granted.
+Status description: Operation Okay
+Failure info: unspecified
+ 
+TST info:
+Version: 1
+Policy OID: 0.4.0.2023.1.1
+Hash Algorithm: sha256
+Message data:
+    0000 - 9c b3 3d ba ec 9d 74 a2-b0 0d d7 5a 33 02 dc c9   ..=...t....Z3...
+    0010 - eb 52 89 4e 99 df d7 89-2c 45 88 a9 fc 6f b6 41   .R.N....,E...o.A
+Serial number: 0x446C992776632C88
+Time stamp: Feb 16 11:08:37 2024 GMT
+Accuracy: 0x01 seconds, unspecified millis, unspecified micros
+Ordering: no
+Nonce: 0xF2E3F6842E9A72A5
+TSA: DirName:/CN=DEMO SK TIMESTAMPING AUTHORITY 2023E/2.5.4.97=NTREE-10747013/O=SK ID Solutions AS/C=EE
+Extensions:
+```
+
+
+## A Quick Overview of Timestamping
 ### What is trusted digital timestamp and why do I need one?
 
 It is critical to identify date and time for events as they happen. It reduces the relevancy of the information when the exact time for an event under observation when the correct time information of its happening can't be identified. In other words, correct time and date is an important property of an event. Adding the correct time on electronic documents is called timestamping. Timestamping follows the standard [RFC3161](https://www.ietf.org/rfc/rfc3161.txt) (with updates standardised in [RFC5816](https://datatracker.ietf.org/doc/html/rfc5816)). 
