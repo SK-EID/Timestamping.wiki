@@ -16,10 +16,10 @@ For overall service information refer to [SK website](https://www.skidsolutions.
 touch file.txt
 ```
 
-2. Issue a command (or more like a series of piped commands) that generates timestamping request on the hash of the input file (or any other, adjust the file name as needed), ; the response will be written into response.tsr file. 
+2. Issue a command (or more like a series of piped commands) that generates timestamping request on the hash of the input file (or any other, adjust the file name as needed); the response will be written into response.tsr file. 
 
 ```
-openssl ts -query -data file.txt -cert -sha256| tee request.tsq | curl -s -S -H 'Content-Type: application/timestamp-query' --data-binary @- http://tsa.demo.sk.ee/tsa/ -o response.tsr
+openssl ts -query -data file.txt -cert -sha256| tee request.tsq | curl -s -S -H 'Content-Type: application/timestamp-query' --data-binary @- http://tsa.demo.sk.ee/tsa -o response.tsr
 ```
 
 3. Parse the received timestamp server response and display it
