@@ -7,6 +7,27 @@ digital signature, meaning that no one is able to change the data once it is rec
 
 For overall service information refer to [SK website](https://www.skidsolutions.eu/en/services/time-stamping-service/)
 
+## For the impatient
+### Quick TS query against SK Demo environment Timestamping
+
+1. Create a file to be timestamped like this (or use an existing one) as document to be timestamped
+
+```
+touch file.txt
+```
+
+2. Issue a command (or more like a series of piped commands) that generates timestamping request on the hash of the input file (or any other, adjust the file name as needed), ; the response will be written into response.tsr file. 
+
+```
+openssl ts -query -data file.txt -cert -sha256| tee request.tsq | curl -s -S -H 'Content-Type: application/timestamp-query' --data-binary @- http://tsa.demo.sk.ee/tsa/ -o response.tsr
+```
+
+3. Parse the received timestamp server response and display it
+
+```
+openssl ts -reply -in response.tsr -text
+```
+
 ## Quick Overview of Timestamping
 ### What is trusted digital timestamp and why do I need one?
 
