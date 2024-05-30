@@ -17,7 +17,6 @@ Timestamping Service is a HTTP service that responds to HTTP POST method
 |Supported hash algorithms | SHA256, SHA384, SHA512          |
 | Signing key parameter              |SK TSA CA 2023R: 4096bit RSA <br>  SK TSA CA 2023E: elliptic curve P-256         |
 | Signing algorithm available             | SK TSA CA 2023E: SHA256withECDSA <br> SK TSA CA 2023R: SHA512withRSA        |
-| Supported service policies             | 0.4.0.2023.1.1          |
 | Supported extensions in requests             | Not specified           |
 | Responses to the correct requests include the following |- Status information  - Operation Okay <br>- Signing hash algorithm <br>- Timestamping policy OID <br>- Timestamp time<br>- Timestamping Service Certificate (not incl. certificate chain)<br>- Extensions in use<br>- nonce value<br>- Precision (0x01 seconds)<br>- tsa (timestamping service certificate DN)|
 | Responses to the incorrect requests include the following | - Status information Rejected<br>- Error description|
