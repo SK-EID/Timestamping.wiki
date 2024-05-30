@@ -50,11 +50,11 @@ _Figure 5: Production environment setup starting **24.01.2024 14:00**_
 In TEST timestamping service, there are two brand new endpoints available in addition to existing one, by following:
 
 **EXISTING:**
-* [http://tsa.demo.sk.ee/tsa](http://tsa.demo.sk.ee/tsa) - uses 2048 bit RSA key, certificate issued under test root certificate named CN=TEST of EE Certification Centre Root CA. Will start using new PKI hierarchy (certificate with ECC 256-bit integer) from 07.11.2023
+* ht<span>tp://tsa.demo.sk.ee/tsa - uses 2048 bit RSA key, certificate issued under test root certificate named CN=TEST of EE Certification Centre Root CA. Will start using new PKI hierarchy (certificate with ECC 256-bit integer) from 07.11.2023
 
 **NEW:**
-* [http://tsa.demo.sk.ee/tsaecc](http://tsa.demo.sk.ee/tsaecc) - uses ECC 256 bit integer key, certificate is issued under intermediate CA named CN=TEST of SK TSA CA 2023E
-* [http://tsa.demo.sk.ee/tsarsa](http://tsa.demo.sk.ee/tsarsa) - uses 4096 bit RSA key, certificate is issued under intermediate CA named CN=TEST of SK TSA CA 2023R
+* ht<span>tp://tsa.demo.sk.ee/tsaecc - uses ECC 256 bit integer key, certificate is issued under intermediate CA named CN=TEST of SK TSA CA 2023E
+* ht<span>tp://tsa.demo.sk.ee/tsarsa - uses 4096 bit RSA key, certificate is issued under intermediate CA named CN=TEST of SK TSA CA 2023R
 
 Please check Figure 2 to see picture of test environment setup. The same setup will be also in production see Figure 3!
 All new test PKI chain certificates can be found from SK repository under tab named "Test certificates" [here](https://www.skidsolutions.eu/en/Repository/certs/certificates-for-testing)
@@ -62,8 +62,8 @@ All new test PKI chain certificates can be found from SK repository under tab na
 **3. What are the new production service endpoints and where could new certificates be downloaded?**
 
 New TSA service endpoints for production:
-* http://tsa.sk.ee/ecc
-* http://tsa.sk.ee/rsa
+* ht<span>tp://tsa.sk.ee/ecc
+* ht<span>tp://tsa.sk.ee/rsa
 
 (all endpoints available also in HTTPS)
 
