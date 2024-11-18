@@ -1,5 +1,6 @@
 ## Changes in Time-Stamping service 2023/2024
 
+** NB! This page is about to be updated soon. **
 **UPDATED: Important dates for timestamping service changes 2023/24**
 
 * **July 2023** - new TSA servive endpoints available in TEST environment - **EXECUTED**
