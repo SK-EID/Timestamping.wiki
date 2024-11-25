@@ -1,6 +1,9 @@
 ## Changes in Time-Stamping service 2023/2024
 
-**NB! This page is about to be updated soon.**
+**NB! The change has been implemented; the current situation is described on the [Technical Data](https://github.com/SK-EID/Timestamping/wiki/Timestamping-Service-Technical-Information) page. This page is retained for historical reference.**
+
+
+***
 
 **UPDATED: Important dates for timestamping service changes 2023/24**
 
@@ -9,7 +12,6 @@
 * **08.11.2023** - new TSA service production endpoints available (See Figure 4) - **EXECUTED**
 * **24.01.2024** @14:00 EET - PRODUCTION endpoint tsa.sk.ee switch to new PKI chain (See Figure 5) - **EXECUTED**
 
-***
 
 **1. What are the main differences between current and future setup?**
 
