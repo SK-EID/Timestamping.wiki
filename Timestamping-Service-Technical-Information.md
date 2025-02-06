@@ -5,7 +5,7 @@ Timestamping Service is a HTTP service that responds to HTTP POST method
 The PKI chain certificates can be found in [SK repository](https://www.skidsolutions.eu/resources/certificates/).
 
 
-![Figure 5: Production environment setup starting 24.01.2024](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_5_TSA_TO%20BE_live.png?raw=true)
+![Figure 5: Production environment setup starting 24.01.2024](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_5_TSA__live.png?raw=true)
 
 _Figure 5: Production environment setup_
 
