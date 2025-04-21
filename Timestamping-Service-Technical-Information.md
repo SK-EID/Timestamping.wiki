@@ -5,7 +5,7 @@ Timestamping Service is a HTTP service that responds to HTTP POST method
 The PKI chain certificates can be found in [SK repository](https://www.skidsolutions.eu/resources/certificates/).
 
 
-![Figure: Production environment setup starting 24.01.2024](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_5_TSA__live.png?raw=true)
+![Figure: Production environment setup ](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_5_TSA__live.png?raw=true)
 
 _Figure: Production environment setup_
 
@@ -13,9 +13,9 @@ _Figure: Production environment setup_
 ## Service Endpoints
 | Parameter  | Value  |
 |--------------|-----------|
-| LIVE Service address |<b>Issuer CN=SK TSA CA 2023E</b><br> ht<span>tp://</span>tsa.sk.ee  <br> ht<span>tp://</span>tsa.sk.ee/ecc <br> <br> <b>Issuer CN=SK TSA CA 2023R</b><br> ht<span>tp://</span>tsa.sk.ee/rsa <br> <br> All endpoints available also via HTTPS. <br> <br> TLS certificate for HTTPS endpoint to be included in the client application trust list is available at [https://c.sk.ee/tsa-tls/tsa_sk_ee.crt](https://c.sk.ee/tsa-tls/tsa_sk_ee.crt) |
+| LIVE Service address |<b>Issuer CN=SK TSA CA 2023E</b><br> ht<span>tp://</span>tsa.sk.ee  <br> ht<span>tp://</span>tsa.sk.ee/ecc <br> <br> <b>Issuer CN=SK TSA CA 2023R</b><br> ht<span>tp://</span>tsa.sk.ee/rsa <br> <br> All endpoints available also via HTTPS. <br> <br>|
 | LIVE TSU certificates             | [SK TIMESTAMPING UNIT 2024E](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) <br> [SK TIMESTAMPING UNIT 2024R](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) <br>
-| TEST environment endpoints             | <b>Issuer CN=TEST of SK TSA CA 2023E<br> </b>ht<span>tp://</span>tsa.demo.sk.ee/tsa   <br> </b>ht<span>tp://</span>tsa.demo.sk.ee/tsaecc <br> <br><b>Issuer CN=TEST of SK TSA CA 2023R</b><br>ht<span>tp://</span>tsa.demo.sk.ee/tsarsa <br> <br> All TEST endpoints available also via HTTPS <br> <br>  TLS certificate for HTTPS endpoint to be included in the client application trust list is available at [https://c.sk.ee/tsa-tls/tsa_demo_sk_ee.crt](https://c.sk.ee/tsa-tls/tsa_demo_sk_ee.crt)| 
+| TEST environment endpoints             | <b>Issuer CN=TEST of SK TSA CA 2023E<br> </b>ht<span>tp://</span>tsa.demo.sk.ee/tsa   <br> </b>ht<span>tp://</span>tsa.demo.sk.ee/tsaecc <br> <br><b>Issuer CN=TEST of SK TSA CA 2023R</b><br>ht<span>tp://</span>tsa.demo.sk.ee/tsarsa <br> <br> All TEST endpoints available also via HTTPS <br> <br>| 
 | TEST TSU certificates           | [DEMO SK TIMESTAMPING UNIT 2025E](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025E.der.crt) <br> [DEMO SK TIMESTAMPING UNIT 2025R](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025R.der.crt)         |
 
 | Parameter  | Value  |
