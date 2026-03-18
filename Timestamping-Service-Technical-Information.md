@@ -20,7 +20,7 @@ _Figure: Production environment setup_
 
 | Parameter  | Value  |
 |--------------|-----------|
-| Repository              | Timestamping Authority Practice Statement v7.0 [PDF](https://www.skidsolutions.eu/resources/time-stamping-principles-and-conditions-for-use/)           |
+| Repository              | Timestamping Authority Practice Statement v9.0 [PDF](https://www.skidsolutions.eu/resources/time-stamping-principles-and-conditions-for-use/)           |
 | Timestamping policy OID             | 0.4.0.2023.1.1           |
 |Supported hash algorithms | SHA256, SHA384, SHA512          |
 | Signing key parameter              |SK TSA CA 2023R: 4096bit RSA <br>  SK TSA CA 2023E: elliptic curve P-256         |
