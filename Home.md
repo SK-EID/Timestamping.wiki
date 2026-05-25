@@ -89,7 +89,7 @@ Timestamp server is usually a software application, although it can also be impl
 * Extensions (if applicable)
 * Digital signature of the response
 
-### RFS 3161 Timestamping  request and response  in  [ASN.1](https://www.itu.int/en/ITU-T/asn1/Pages/introduction.aspx) format 
+### RFC 3161 Timestamping  request and response  in  [ASN.1](https://www.itu.int/en/ITU-T/asn1/Pages/introduction.aspx) format 
 **Request**
 
 ```
