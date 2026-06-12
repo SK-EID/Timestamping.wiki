@@ -1,4 +1,3 @@
-
 # Technical Data
 Timestamping Service is a HTTP service that responds to HTTP POST method
 
@@ -11,24 +10,32 @@ _Figure: Production environment setup_
 
 
 ## Service Endpoints
+
+### Production Service
+
 | Parameter  | Value  |
 |--------------|-----------|
-| LIVE Service address |<b>Issuer CN=SK TSA CA 2023E</b><br> ht<span>tp://</span>tsa.sk.ee  <br> ht<span>tp://</span>tsa.sk.ee/ecc <br> <br> <b>Issuer CN=SK TSA CA 2023R</b><br> ht<span>tp://</span>tsa.sk.ee/rsa <br> <br> All endpoints available also via HTTPS. <br> <br>|
-| LIVE TSU certificates             | [SK TIMESTAMPING UNIT 2026E](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) <br> [SK TIMESTAMPING UNIT 2026R](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) <br>
-| TEST environment endpoints             | <b>Issuer CN=TEST of SK TSA CA 2023E<br> </b>ht<span>tp://</span>tsa.demo.sk.ee/tsa   <br> </b>ht<span>tp://</span>tsa.demo.sk.ee/tsaecc <br> <br><b>Issuer CN=TEST of SK TSA CA 2023R</b><br>ht<span>tp://</span>tsa.demo.sk.ee/tsarsa <br> <br> All TEST endpoints available also via HTTPS <br> <br>| 
-| TEST TSU certificates           | [DEMO SK TIMESTAMPING UNIT 2025E](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025E.der.crt) <br> [DEMO SK TIMESTAMPING UNIT 2025R](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025R.der.crt)         |
+| Service address |<b>Issuer CN=SK TSA CA 2023E</b><br> ht<span>tp://</span>tsa.sk.ee  <br> ht<span>tp://</span>tsa.sk.ee/ecc <br> <br> <b>Issuer CN=SK TSA CA 2023R</b><br> ht<span>tp://</span>tsa.sk.ee/rsa <br> <br> All endpoints available also via HTTPS. <br> <br>|
+| TSU certificates | [SK TIMESTAMPING UNIT 2026E](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) <br> [SK TIMESTAMPING UNIT 2026R](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) <br>|
+
+### Demo Service
+
+| Parameter  | Value  |
+|--------------|-----------|
+| Service address |<b>Issuer CN=TEST of SK TSA CA 2023E</b><br> ht<span>tp://</span>tsa.demo.sk.ee/tsa <br> ht<span>tp://</span>tsa.demo.sk.ee/tsaecc <br> <br><b>Issuer CN=TEST of SK TSA CA 2023R</b><br> ht<span>tp://</span>tsa.demo.sk.ee/tsarsa <br> <br> All TEST endpoints available also via HTTPS <br> <br>|
+| TSU certificates | [DEMO SK TIMESTAMPING UNIT 2025E](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025E.der.crt) <br> [DEMO SK TIMESTAMPING UNIT 2025R](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025R.der.crt) |
+
+## General Technical Parameters
 
 | Parameter  | Value  |
 |--------------|-----------|
 | Repository              | Timestamping Authority Practice Statement v9.0 [PDF](https://www.skidsolutions.eu/resources/time-stamping-principles-and-conditions-for-use/)           |
 | Timestamping policy OID             | 0.4.0.2023.1.1           |
-|Supported hash algorithms | SHA256, SHA384, SHA512          |
-| Signing key parameter              |SK TSA CA 2023R: 4096bit RSA <br>  SK TSA CA 2023E: elliptic curve P-256         |
+| Supported hash algorithms | SHA256, SHA384, SHA512          |
+| Signing key parameter              | SK TSA CA 2023R: 4096bit RSA <br>  SK TSA CA 2023E: elliptic curve P-256         |
 | Signing algorithm available             | SK TSA CA 2023E: SHA256withECDSA <br> SK TSA CA 2023R: SHA512withRSA        |
 | Supported extensions in requests             | Not specified           |
 | Responses to the correct requests include the following |- Status information  - Operation Okay <br>- Signing hash algorithm <br>- Timestamping policy OID <br>- Timestamp time<br>- Timestamping Service Certificate (not incl. certificate chain)<br>- Extensions in use<br>- nonce value<br>- Precision (0x01 seconds)<br>- tsa (timestamping service certificate DN)|
 | Responses to the incorrect requests include the following | - Status information Rejected<br>- Error description|
 | Response to the request from a client that has no access to the timestamping service| HTTP status code 403 - Forbidden|
-|Response to the non-timestamping query | HTTP status code 400 - Bad request|
- 
-
+| Response to the non-timestamping query | HTTP status code 400 - Bad request|
