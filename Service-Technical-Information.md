@@ -29,10 +29,11 @@ The PKI chain certificates can be found in [SK repository](https://www.skidsolut
 
 _Figure: Production environment setup_
 
-| Parameter  | Value  |
-|--------------|-----------|
-| Service address |<b>Issuer CN=SK TSA CA 2023E</b><br> ht<span>tp://</span>tsa.sk.ee  <br> ht<span>tp://</span>tsa.sk.ee/ecc <br> <br> <b>Issuer CN=SK TSA CA 2023R</b><br> ht<span>tp://</span>tsa.sk.ee/rsa <br> <br> All endpoints available also via HTTPS. <br> <br>|
-| TSU certificates | [SK TIMESTAMPING UNIT 2026E](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) <br> [SK TIMESTAMPING UNIT 2026R](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) <br>|
+| Service URL | Signing key algorithm | TSU certificate |
+|--------------|-----------|-----------|
+| ht<span>tp://</span>tsa.sk.ee | ECC 256 | [SK TIMESTAMPING UNIT 2026E](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) |
+| ht<span>tp://</span>tsa.sk.ee/ecc | ECC 256 | [SK TIMESTAMPING UNIT 2026E](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) |
+| ht<span>tp://</span>tsa.sk.ee/rsa | RSA 4096 | [SK TIMESTAMPING UNIT 2026R](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) |
 
 
 ***
