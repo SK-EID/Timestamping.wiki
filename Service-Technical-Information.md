@@ -20,6 +20,7 @@ The PKI chain certificates can be found in [SK repository](https://www.skidsolut
 | Response to the request from a client that has no access to the timestamping service| HTTP status code 403 - Forbidden|
 | Response to the non-timestamping query | HTTP status code 400 - Bad request|
 
+*All endpoints are also available via HTTPS
 
 ## Service architecture
 
@@ -44,11 +45,13 @@ _Figure: Production environment setup_
 _Figure: Demo environment setup_
 
 
-| Service URL | Signing key algorithm | TSU certificate |
+| Service URL | Signing key algorithm | signing certificate* |
 |--------------|-----------|-----------|
 | ht<span>tp://</span>tsa.demo.sk.ee/tsa | ECC 256 | [DEMO SK TIMESTAMPING UNIT 2025E](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025E.der.crt) |
 | ht<span>tp://</span>tsa.demo.sk.ee/tsaecc | ECC 256 | [DEMO SK TIMESTAMPING UNIT 2025E](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025E.der.crt) |
 | ht<span>tp://</span>tsa.demo.sk.ee/tsarsa | RSA 4096 | [DEMO SK TIMESTAMPING UNIT 2025R](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025R.der.crt) |
 | ht<span>tp://</span>tsa.demo.sk.ee/tsapqc | ML-DSA-65 | [TEST of SK TIMESTAMPING UNIT PQC 2026](http://c.sk.ee/TEST_of_SK_TIMESTAMPING_UNIT_PQC_2026.der.crt) |
 
-
+*PQC (Post Quantum Cryptography) demo intermediate and root certificates can be downloaded from the repository accordingly:
+<br>[TEST of SK TSA CA PQC 2026](http://c.sk.ee/TEST_of_SK_TSA_CA_PQC_2026.der.crt) <br>
+[TEST of SK ROOT PQC G1](http://c.sk.ee/TEST_SK_ROOT_PQC_G1.der.crt)
