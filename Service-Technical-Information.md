@@ -1,29 +1,9 @@
+
+
 # Technical Data
 Timestamping Service is a HTTP service that responds to HTTP POST method
 
 The PKI chain certificates can be found in [SK repository](https://www.skidsolutions.eu/resources/certificates/).
-
-
-![Figure: Production environment setup ](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_5_TSA__live.png?raw=true)
-
-_Figure: Production environment setup_
-
-
-## Service Endpoints
-
-### Production Service
-
-| Parameter  | Value  |
-|--------------|-----------|
-| Service address |<b>Issuer CN=SK TSA CA 2023E</b><br> ht<span>tp://</span>tsa.sk.ee  <br> ht<span>tp://</span>tsa.sk.ee/ecc <br> <br> <b>Issuer CN=SK TSA CA 2023R</b><br> ht<span>tp://</span>tsa.sk.ee/rsa <br> <br> All endpoints available also via HTTPS. <br> <br>|
-| TSU certificates | [SK TIMESTAMPING UNIT 2026E](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) <br> [SK TIMESTAMPING UNIT 2026R](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) <br>|
-
-### Demo Service
-
-| Parameter  | Value  |
-|--------------|-----------|
-| Service address |<b>Issuer CN=TEST of SK TSA CA 2023E</b><br> ht<span>tp://</span>tsa.demo.sk.ee/tsa <br> ht<span>tp://</span>tsa.demo.sk.ee/tsaecc <br> <br><b>Issuer CN=TEST of SK TSA CA 2023R</b><br> ht<span>tp://</span>tsa.demo.sk.ee/tsarsa <br> <br> All TEST endpoints available also via HTTPS <br> <br>|
-| TSU certificates | [DEMO SK TIMESTAMPING UNIT 2025E](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025E.der.crt) <br> [DEMO SK TIMESTAMPING UNIT 2025R](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025R.der.crt) |
 
 ## General Technical Parameters
 
@@ -39,3 +19,35 @@ _Figure: Production environment setup_
 | Responses to the incorrect requests include the following | - Status information Rejected<br>- Error description|
 | Response to the request from a client that has no access to the timestamping service| HTTP status code 403 - Forbidden|
 | Response to the non-timestamping query | HTTP status code 400 - Bad request|
+
+
+## Service architecture
+
+### Production service environment parameters
+
+![Figure: Production environment setup ](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_5_TSA__live.png?raw=true)
+
+_Figure: Production environment setup_
+
+| Parameter  | Value  |
+|--------------|-----------|
+| Service address |<b>Issuer CN=SK TSA CA 2023E</b><br> ht<span>tp://</span>tsa.sk.ee  <br> ht<span>tp://</span>tsa.sk.ee/ecc <br> <br> <b>Issuer CN=SK TSA CA 2023R</b><br> ht<span>tp://</span>tsa.sk.ee/rsa <br> <br> All endpoints available also via HTTPS. <br> <br>|
+| TSU certificates | [SK TIMESTAMPING UNIT 2026E](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) <br> [SK TIMESTAMPING UNIT 2026R](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) <br>|
+
+
+***
+### Demo service environment parameters
+
+![Figure: Demo environment setup ](https://github.com/SK-EID/Timestamping/blob/a2b0e624f3b8fd51df317d85a513298797492940/docs/images/fig_6_TSA_DEMO_current.png)
+
+_Figure: Demo environment setup_
+
+
+| Service URL | Signing key algorithm | TSU certificate |
+|--------------|-----------|-----------|
+| ht<span>tp://</span>tsa.demo.sk.ee/tsa | ECC 256 | [DEMO SK TIMESTAMPING UNIT 2025E](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025E.der.crt) |
+| ht<span>tp://</span>tsa.demo.sk.ee/tsaecc | ECC 256 | [DEMO SK TIMESTAMPING UNIT 2025E](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025E.der.crt) |
+| ht<span>tp://</span>tsa.demo.sk.ee/tsarsa | RSA 4096 | [DEMO SK TIMESTAMPING UNIT 2025R](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025R.der.crt) |
+| ht<span>tp://</span>tsa.demo.sk.ee/tsapqc | ML-DSA-65 | [TEST of SK TIMESTAMPING UNIT PQC 2026](http://c.sk.ee/TEST_of_SK_TIMESTAMPING_UNIT_PQC_2026.der.crt) |
+
+
