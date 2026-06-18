@@ -12,3 +12,4 @@
 | Date | Description |
 |--------------|-----------|
 |11.05.2026 |    Added 'qcStatements' extension to time-stamping token (response). As described by ETSI EN 319 422 and defined in IETF RFC 3739 clause 3.2.6  |
+|18.06.2026 |    PQC (Post Quantum Cryptography) based DEMO service URL http://tsa.demo.sk.ee/tsapqc is available, using ML-DSA-65 to sign timestamps  |
