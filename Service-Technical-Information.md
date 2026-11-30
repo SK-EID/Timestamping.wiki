@@ -26,7 +26,7 @@ The PKI chain certificates can be found in [SK repository](https://www.skidsolut
 
 ### Production service environment parameters
 
-![Figure: Production environment setup ](https://github.com/SK-EID/Timestamping/blob/main/docs/images/fig_5_TSA__live.png?raw=true)
+![Figure: Production environment setup ](https://github.com/SK-EID/Timestamping/blob/7b740e2e95331610c514afdce45f42e05e9e7767/docs/images/sk_tsa_production.png)
 
 _Figure: Production environment setup_
 
@@ -40,7 +40,7 @@ _Figure: Production environment setup_
 ***
 ### Demo service environment parameters
 
-![Figure: Demo environment setup ](https://github.com/SK-EID/Timestamping/blob/a2b0e624f3b8fd51df317d85a513298797492940/docs/images/fig_6_TSA_DEMO_current.png)
+![Figure: Demo environment setup ](https://github.com/SK-EID/Timestamping/blob/7b740e2e95331610c514afdce45f42e05e9e7767/docs/images/sk_tsa_demo.png)
 
 
 _Figure: Demo environment setup_
