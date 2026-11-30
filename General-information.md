@@ -12,6 +12,8 @@ Both services follow the international standard [RFC 3161](https://www.rfc-edito
 For overall service information, please refer to the [SK website](https://www.skidsolutions.eu/en/services/time-stamping-service/) and 
 [Timestamping service page](https://timestamping.skidsolutions.eu/)
 
+For visual overview and demo purposes, refer to: [Timestamping Demoland](https://timestamping.demo.sk.ee/)
+
 
 ## Time-Stamping Services Comparison
 
