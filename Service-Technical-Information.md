@@ -42,6 +42,7 @@ _Figure: Production environment setup_
 
 ![Figure: Demo environment setup ](https://github.com/SK-EID/Timestamping/blob/a2b0e624f3b8fd51df317d85a513298797492940/docs/images/fig_6_TSA_DEMO_current.png)
 
+
 _Figure: Demo environment setup_
 
 
