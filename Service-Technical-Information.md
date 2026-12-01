@@ -1,34 +1,78 @@
-
-
 # Technical Data
-Timestamping Service is a HTTP service that responds to HTTP POST method
 
-The PKI chain certificates can be found in [SK repository](https://www.skidsolutions.eu/resources/certificates/).
+
+For environment-specific endpoint details, see:
+- [Production Service](https://github.com/SK-EID/Timestamping/wiki/Production-Service)
+- [Demo Service](https://github.com/SK-EID/Timestamping/wiki/Demo-Service)
 
 ## General Technical Parameters
 
-| Parameter  | Value  |
-|--------------|-----------|
-| Repository              | Timestamping Authority Practice Statement v9.0 [PDF](https://www.skidsolutions.eu/resources/time-stamping-principles-and-conditions-for-use/)           |
-| Timestamping policy OID             | 0.4.0.2023.1.1           |
-| Supported hash algorithms | SHA256, SHA384, SHA512          |
-| Signing key parameter              | SK TSA CA 2023R: 4096bit RSA <br>  SK TSA CA 2023E: elliptic curve P-256         |
-| Signing algorithm available             | SK TSA CA 2023E: SHA256withECDSA <br> SK TSA CA 2023R: SHA512withRSA        |
-| Supported extensions in requests             | Not specified           |
-| Responses to the correct requests include the following |- Status information  - Operation Okay <br>- Signing hash algorithm <br>- Timestamping policy OID <br>- Timestamp time<br>- Timestamping Service Certificate (not incl. certificate chain)<br>- Extensions in use<br>- nonce value<br>- Precision (0x01 seconds)<br>- tsa (timestamping service certificate DN)|
-| Responses to the incorrect requests include the following | - Status information Rejected<br>- Error description|
-| Response to the request from a client that has no access to the timestamping service| HTTP status code 403 - Forbidden|
-| Response to the non-timestamping query | HTTP status code 400 - Bad request|
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>SK Qualified Electronic Time Stamp</th>
+<th>SK Electronic Time Stamp (RFC 3161)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Timestamping policy OID</td>
+<td colspan="2">0.4.0.2023.1.1</td>
+</tr>
+<tr>
+<td>TSU signing key algorithm</td>
+<td>SK TSA CA 2023E: elliptic curve P-256<br>SK TSA CA 2023R: RSA 4096</td>
+<td>TEST of SK TSA CA PQC 2026: ML-DSA-65</td>
+</tr>
+<tr>
+<td>TSU signature algorithm</td>
+<td>SK TSA CA 2023E: SHA256withECDSA<br>SK TSA CA 2023R: SHA512withRSA</td>
+<td>id-ml-dsa-65</td>
+</tr>
+<tr>
+<td>Supported hash algorithms</td>
+<td>SHA256, SHA384, SHA512</td>
+<td>SHA256, SHA384, SHA512</td>
+</tr>
+<tr>
+<td>Supported extensions in requests</td>
+<td>Not specified</td>
+<td>Not specified</td>
+</tr>
+<tr>
+<td>Responses to the correct requests include the following</td>
+<td colspan="2">- Status information - Operation Okay<br>- Signing hash algorithm<br>- Timestamping policy OID<br>- Timestamp time<br>- Timestamping Service Certificate (not incl. certificate chain)<br>- Extensions in use<br>- nonce value<br>- Precision (0x01 seconds)<br>- tsa (timestamping service certificate DN)</td>
+</tr>
+<tr>
+<td><code>qcStatements</code> in response</td>
+<td>✅ esi4-qtstStatement-1 (0.4.0.19422.1.1)</td>
+<td>❌ No</td>
+</tr>
+<tr>
+<td>Responses to the incorrect requests include the following</td>
+<td colspan="2">- Status information Rejected<br>- Error description</td>
+</tr>
+<tr>
+<td>Response to the request from a client that has no access to the timestamping service</td>
+<td colspan="2">HTTP status code 403 - Forbidden</td>
+</tr>
+<tr>
+<td>Response to the non-timestamping query</td>
+<td colspan="2">HTTP status code 400 - Bad request</td>
+</tr>
+</tbody>
+</table>
 
-*All endpoints are also available via HTTPS
 
-## Service architecture
 
-### Production service environment parameters
+# Production Service
 
-![Figure: Production environment setup ](https://github.com/SK-EID/Timestamping/blob/7b740e2e95331610c514afdce45f42e05e9e7767/docs/images/sk_tsa_production.png)
+![Figure: Production environment setup](https://github.com/SK-EID/Timestamping/blob/7b740e2e95331610c514afdce45f42e05e9e7767/docs/images/sk_tsa_production.png)
 
 _Figure: Production environment setup_
+
+## SK Qualified Electronic Time Stamp
 
 | Service URL | Signing key algorithm | TSU certificate |
 |--------------|-----------|-----------|
@@ -36,23 +80,45 @@ _Figure: Production environment setup_
 | ht<span>tp://</span>tsa.sk.ee/ecc | ECC 256 | [SK TIMESTAMPING UNIT 2026E](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) |
 | ht<span>tp://</span>tsa.sk.ee/rsa | RSA 4096 | [SK TIMESTAMPING UNIT 2026R](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) |
 
+> **Note:** SK Qualified Electronic Time Stamp service certificates are included in the [eIDAS Trusted Services List](https://sr.riik.ee/en/trusted-list/).
+
+CA chain certificates can be found in [SK repository](https://www.skidsolutions.eu/resources/certificates/).
+
+> All endpoints available also via HTTPS.
+
+## SK Electronic Time Stamp (RFC 3161)
+
+| Service URL | Signing key algorithm | TSU certificate |
+|--------------|-----------|-----------|
+| ht<span>tp://</span>tsa.sk.ee/pqc/ | ML-DSA-65 | [SK TIMESTAMPING UNIT PQC 2027](http://c.sk.ee/SK_TIMESTAMPING_UNIT_PQC_2027.pem.crt) |
+
+> Available also via HTTPS.
+
+*PQC CA (intermediate and root) certificates:
+<br>[SK TSA CA PQC 2026](http://c.sk.ee/SK_TSA_CA_PQC_2026.pem.crt)
+<br>[SK ROOT PQC G0](http://c.sk.ee/SK_ROOT_PQC_G0.pem.crt)
+
 
 ***
-### Demo service environment parameters
+# Demo Service
 
-![Figure: Demo environment setup ](https://github.com/SK-EID/Timestamping/blob/7b740e2e95331610c514afdce45f42e05e9e7767/docs/images/sk_tsa_demo.png)
-
+![Figure: Demo environment setup](https://github.com/SK-EID/Timestamping/blob/7b740e2e95331610c514afdce45f42e05e9e7767/docs/images/sk_tsa_demo.png)
 
 _Figure: Demo environment setup_
 
+> **Note:** Demo service certificates are included in the [eIDAS TEST Trusted Services List](https://open-eid.github.io/test-TL/EE_T.xml).
 
-| Service URL | Signing key algorithm | signing certificate* |
+You can visually test how the service works at [https://timestamping.demo.sk.ee/](https://timestamping.demo.sk.ee/)
+
+| Service URL | Signing key algorithm | TSU certificate |
 |--------------|-----------|-----------|
 | ht<span>tp://</span>tsa.demo.sk.ee/tsa | ECC 256 | [DEMO SK TIMESTAMPING UNIT 2025E](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025E.der.crt) |
 | ht<span>tp://</span>tsa.demo.sk.ee/tsaecc | ECC 256 | [DEMO SK TIMESTAMPING UNIT 2025E](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025E.der.crt) |
 | ht<span>tp://</span>tsa.demo.sk.ee/tsarsa | RSA 4096 | [DEMO SK TIMESTAMPING UNIT 2025R](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025R.der.crt) |
 | ht<span>tp://</span>tsa.demo.sk.ee/tsapqc | ML-DSA-65 | [TEST of SK TIMESTAMPING UNIT PQC 2026](http://c.sk.ee/TEST_of_SK_TIMESTAMPING_UNIT_PQC_2026.der.crt) |
 
-*PQC (Post Quantum Cryptography) demo intermediate and root certificates can be downloaded from the repository accordingly:
-<br>[TEST of SK TSA CA PQC 2026](http://c.sk.ee/TEST_of_SK_TSA_CA_PQC_2026.der.crt) <br>
-[TEST of SK ROOT PQC G1](http://c.sk.ee/TEST_SK_ROOT_PQC_G1.der.crt)
+> All endpoints available also via HTTPS.
+
+*Test PQC CA (intermediate and root) certificates:
+<br>[TEST of SK TSA CA PQC 2026](http://c.sk.ee/TEST_of_SK_TSA_CA_PQC_2026.der.crt)
+<br>[TEST of SK ROOT PQC G1](http://c.sk.ee/TEST_SK_ROOT_PQC_G1.der.crt)
