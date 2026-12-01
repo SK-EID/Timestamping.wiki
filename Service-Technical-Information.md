@@ -3,7 +3,7 @@
 
 For environment-specific endpoint details, see:
 - [Production Service](https://github.com/SK-EID/Timestamping/wiki/Service-Technical-Information#production-service)
-- [Demo Service](https://github.com/SK-EID/Timestamping/wiki/Demo-Service)
+- [Demo Service](https://github.com/SK-EID/Timestamping/wiki/Service-Technical-Information#demo-service)
 
 ## General Technical Parameters
 
