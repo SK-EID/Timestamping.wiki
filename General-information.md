@@ -26,7 +26,7 @@ For visual overview and demo purposes, refer to: [Timestamping Demoland](https:/
 | **`qcStatements` in response** | ✅ Yes | ❌ No |
 | **Protocol** | RFC 3161 | RFC 3161 |
 | **Time source** | ✅ Accurate GPS time source | ✅ Accurate GPS time source |
-| **Signing key protection** | ✅ HSM, FIPS 140-3 | ✅ HSM, FIPS 140-3 |
+| **Signing key protection** | ✅ HSM, FIPS 140-3 | ✅ HSM, FIPS 140-3 (pending) |
 | **Cryptography** | Classical (RSA, ECC) | Quantum-resistant (PQC) |
 | **Typical use** | Qualified signatures and seals, long-term validation, legally binding documents | Audit trails, data integrity, logging, quantum-resistant use cases |
 
