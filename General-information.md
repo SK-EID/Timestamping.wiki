@@ -20,7 +20,7 @@ For visual overview and demo purposes, refer to: [Timestamping Demoland](https:/
 | Feature | SK Qualified Electronic Time Stamp | SK Electronic Time Stamp (RFC 3161) |
 |---|---|---|
 | **Service level** | eIDAS Qualified | RFC 3161 |
-| **Legal effect** | Legal presumption of accuracy of date/time and data integrity (eIDAS Art. 41(2)) | Admissible as evidence; legal effect not denied (eIDAS Art. 41(1)) |
+| **Legal effect** | Legal presumption of accuracy of date/time and data integrity (eIDAS Art. 41(2)) | Admissibility as evidence and legal effect not denied solely on grounds of electronic form or non-qualified status (eIDAS Art. 41(1)) |
 | **Cross-border recognition** | ✅ Recognised as qualified in all EU Member States | ❌ No automatic recognition |
 | **Listed in EU Trusted List** | ✅ Yes | ❌ No |
 | **`qcStatements` in response** | ✅ Yes | ❌ No |
