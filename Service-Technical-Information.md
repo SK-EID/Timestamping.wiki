@@ -22,12 +22,12 @@ For environment-specific endpoint details, see:
 </tr>
 <tr>
 <td>TSU signing key algorithm</td>
-<td>SK TSA CA 2023E: elliptic curve P-256<br>SK TSA CA 2023R: RSA 4096</td>
-<td>TEST of SK TSA CA PQC 2026: ML-DSA-65</td>
+<td>elliptic curve P-256<br>RSA 4096</td>
+<td>ML-DSA-65</td>
 </tr>
 <tr>
 <td>TSU signature algorithm</td>
-<td>SK TSA CA 2023E: SHA256withECDSA<br>SK TSA CA 2023R: SHA512withRSA</td>
+<td>SHA256withECDSA<br>SHA512withRSA</td>
 <td>id-ml-dsa-65</td>
 </tr>
 <tr>
@@ -79,18 +79,18 @@ _Figure: Production environment setup_
 | ht<span>tp://</span>tsa.sk.ee | ECC 256 | [SK TIMESTAMPING UNIT 2026E](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) |
 | ht<span>tp://</span>tsa.sk.ee/ecc | ECC 256 | [SK TIMESTAMPING UNIT 2026E](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) |
 | ht<span>tp://</span>tsa.sk.ee/rsa | RSA 4096 | [SK TIMESTAMPING UNIT 2026R](https://www.skidsolutions.eu/resources/certificates/#TSA-certificates) |
-
-> **Note:** SK Qualified Electronic Time Stamp service certificates are included in the [eIDAS Trusted Services List](https://sr.riik.ee/en/trusted-list/).
+> All endpoints are also available via HTTPS.
 
 CA chain certificates can be found in [SK repository](https://www.skidsolutions.eu/resources/certificates/).
 
-> All endpoints available also via HTTPS.
+**Note**: SK Qualified Electronic Time Stamp service certificates are included in the [eIDAS Trusted Services List](https://sr.riik.ee/en/trusted-list/).
+
 
 ## SK Electronic Time Stamp (RFC 3161)
 
 | Service URL | Signing key algorithm | TSU certificate |
 |--------------|-----------|-----------|
-| ht<span>tp://</span>tsa.sk.ee/pqc/ | ML-DSA-65 | [SK TIMESTAMPING UNIT PQC 2027](http://c.sk.ee/SK_TIMESTAMPING_UNIT_PQC_2027.pem.crt) |
+| ht<span>tp://</span>tsa.sk.ee/pqc | ML-DSA-65 | [SK TIMESTAMPING UNIT PQC 2027](http://c.sk.ee/SK_TIMESTAMPING_UNIT_PQC_2027.pem.crt) |
 
 > Available also via HTTPS.
 
@@ -106,8 +106,6 @@ CA chain certificates can be found in [SK repository](https://www.skidsolutions.
 
 _Figure: Demo environment setup_
 
-> **Note:** Demo service certificates are included in the [eIDAS TEST Trusted Services List](https://open-eid.github.io/test-TL/EE_T.xml).
-
 You can visually test how the service works at [https://timestamping.demo.sk.ee/](https://timestamping.demo.sk.ee/)
 
 | Service URL | Signing key algorithm | TSU certificate |
@@ -116,8 +114,9 @@ You can visually test how the service works at [https://timestamping.demo.sk.ee/
 | ht<span>tp://</span>tsa.demo.sk.ee/tsaecc | ECC 256 | [DEMO SK TIMESTAMPING UNIT 2025E](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025E.der.crt) |
 | ht<span>tp://</span>tsa.demo.sk.ee/tsarsa | RSA 4096 | [DEMO SK TIMESTAMPING UNIT 2025R](https://c.sk.ee/DEMO_SK_TIMESTAMPING_UNIT_2025R.der.crt) |
 | ht<span>tp://</span>tsa.demo.sk.ee/tsapqc | ML-DSA-65 | [TEST of SK TIMESTAMPING UNIT PQC 2026](http://c.sk.ee/TEST_of_SK_TIMESTAMPING_UNIT_PQC_2026.der.crt) |
-
 > All endpoints available also via HTTPS.
+
+**Note:** Demo service certificates are included in the [eIDAS TEST Trusted Services List](https://open-eid.github.io/test-TL/EE_T.xml).
 
 *Test PQC CA (intermediate and root) certificates:
 <br>[TEST of SK TSA CA PQC 2026](http://c.sk.ee/TEST_of_SK_TSA_CA_PQC_2026.der.crt)
