@@ -19,8 +19,8 @@ For visual overview and demo purposes, refer to: [Timestamping Demoland](https:/
 
 | Feature | SK Qualified Electronic Time Stamp | SK Electronic Time Stamp (RFC 3161) |
 |---|---|---|
-| **Service level** | eIDAS Qualified | RFC 3161 |
-| **Service Terms/Policy** | [Qualified service terms ](https://www.skidsolutions.eu/resources/time-stamping-principles-and-conditions-for-use/)| [Service Terms](https://www.skidsolutions.eu/wp-content/uploads/2026/12/Annex_2_General_Terms_of_Subscriber_Agreement.pdf) |
+| **Service level | eIDAS Qualified | RFC 3161 |
+| **Service Terms** | [General Service Terms ](https://www.skidsolutions.eu/upload/files/General_Terms_of_Subscriber_Agreement_4_1.pdf)| [Service Terms, Annex 2](https://www.skidsolutions.eu/wp-content/uploads/2026/12/Annex_2_General_Terms_of_Subscriber_Agreement.pdf) |
 | **Legal effect** | Legal presumption of accuracy of date/time and data integrity (eIDAS Art. 41(2)) | Admissibility as evidence and legal effect not denied solely on grounds of electronic form or non-qualified status (eIDAS Art. 41(1)) |
 | **Cross-border recognition** | ✅ Recognised as qualified in all EU Member States | ❌ No automatic recognition |
 | **Listed in EU Trusted List** | ✅ Yes | ❌ No |
