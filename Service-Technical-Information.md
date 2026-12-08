@@ -86,6 +86,9 @@ CA chain certificates can be found in [SK repository](https://www.skidsolutions.
 
 ## SK Electronic Time Stamp (RFC 3161)
 
+**NB!** Electronic Time Stamp is based on [General Terms of Subscriber
+Agreement, Annex 2](https://www.skidsolutions.eu/wp-content/uploads/2026/12/Annex_2_General_Terms_of_Subscriber_Agreement.pdf).
+
 | Service URL | Signing key algorithm | TSU certificate |
 |--------------|-----------|-----------|
 | ht<span>tp://</span>tsa.sk.ee/pqc | ML-DSA-65 | [SK TIMESTAMPING UNIT PQC 2027](http://c.sk.ee/SK_TIMESTAMPING_UNIT_PQC_2027.pem.crt) |
